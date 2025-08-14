@@ -45,6 +45,8 @@ impl<'a> Filter<'a> {
 pub enum MatchingStrategies {
     #[serde(rename = "all")]
     ALL,
+    #[serde(rename = "first")]
+    FIRST,
     #[serde(rename = "last")]
     LAST,
     #[serde(rename = "frequency")]
